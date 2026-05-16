@@ -1,0 +1,11 @@
+Metric,Value
+Treatment Group Accuracy (%),61.7
+Control Group Accuracy (%),6000.0
+Improvement (percentage points),-5938.3
+T-statistic,0.525
+P-value,0.6011
+Cohen's d effect size,0.12
+Trust-Accuracy Correlation (r),N/A
+Explainability-Trust Correlation (r),N/A
+Model 3 R-squared,0.106
+Group × Experience Interaction (p-value),0.0221
